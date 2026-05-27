@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+
+.header {
+    height: 100vh;
+    background: url("../images/header.jpg") center/cover no-repeat;
+    color: white;
+    position: relative;
+}
+
+.nav {
+    padding: 20px 0;
+}
+
+.nav-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid white;
+    padding: 5px 10px;
+}
+
+.write {
+    color: white;
+    text-decoration: none;
+}
+
+.header-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.header-content h1 {
+    margin-bottom: 20px;
+}
+
+
+.btn {
+    padding: 10px 25px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.white {
+    background: white;
+    color: black;
+}
+
+.black {
+    background: black;
+    color: white;
+}
+
+
+.about {
+    text-align: center;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+
+.works h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    padding: 20px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    margin: 15px 0;
+}
+
+
+.footer {
+    background: black;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footer a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
